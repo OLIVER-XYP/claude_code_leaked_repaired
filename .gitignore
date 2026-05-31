@@ -1,0 +1,19 @@
+node_modules/
+.env
+.env.local
+.env.*.local
+.DS_Store
+dist/
+
+# Build / diagnostic artifacts
+*.log
+status.json
+
+# Temp scratch files used during the repair work
+p.txt
+t.txt
+q.txt
+chk.txt
+rv.txt
+rp.txt
+pkg.orig.json

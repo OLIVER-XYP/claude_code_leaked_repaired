@@ -1758,3 +1758,11 @@ export function setPromptId(id: string | null): void {
 
 
 
+
+
+// Reconstructed: getter stripped from the leak. SendMessageTool and
+// ToolSearchTool import it. replBridgeActive only exists under USER_TYPE===ant,
+// so for the external build it is effectively always false.
+export function isReplBridgeActive(): boolean {
+  return (STATE as { replBridgeActive?: boolean }).replBridgeActive === true
+}
